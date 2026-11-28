@@ -1,0 +1,151 @@
+.stories-main { min-height: 65vh; }
+
+.stories-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, .58fr);
+  align-items: end;
+  gap: 16px 40px;
+  padding-block: clamp(36px, 6vw, 76px);
+  border-bottom: 1px solid var(--line);
+}
+
+.story-kicker {
+  color: var(--cinnabar);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.stories-hero h1 {
+  margin-top: 7px;
+  font: 750 clamp(2.75rem, 7vw, 5.4rem)/1.22 var(--font-display);
+  letter-spacing: .05em;
+}
+
+.stories-intro {
+  max-width: 22em;
+  padding-left: 16px;
+  border-left: 2px solid var(--cinnabar);
+  color: var(--muted);
+}
+
+.stories-status, .story-directory, .story-detail { padding-block: clamp(28px, 5vw, 62px); }
+.story-directory > h2, .story-detail h2 {
+  font: 700 clamp(1.75rem, 4vw, 3.25rem)/1.3 var(--font-display);
+}
+
+.story-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.story-category {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  color: var(--indigo);
+  text-decoration: none;
+  font-size: .9rem;
+}
+
+.story-category:hover { border-color: var(--cinnabar); }
+.story-category[aria-current="true"] { background: var(--indigo); border-color: var(--indigo); color: var(--paper); }
+.story-count { margin-top: 10px; color: var(--muted); font-size: .85rem; }
+
+.story-list {
+  margin: 12px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.story-entry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(145px, .46fr);
+  align-items: center;
+  gap: clamp(16px, 4vw, 56px);
+  padding: clamp(16px, 3vw, 33px);
+  border-bottom: 1px solid var(--line);
+  background: #efe7da;
+  text-decoration: none;
+}
+
+.story-list li + li { margin-top: 12px; }
+
+.story-entry:hover { background: #eae0d1; }
+.story-entry h3 {
+  margin-block: 5px 12px;
+  color: var(--indigo);
+  font: 700 clamp(1.65rem, 3.4vw, 2.9rem)/1.4 var(--font-display);
+}
+
+.story-summary, .story-projects, .story-figure figcaption { color: var(--muted); }
+.story-projects { margin-top: 12px; font-size: .85rem; }
+.story-entry .story-projects { max-width: 45ch; }
+.story-card-action {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--cinnabar);
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+
+.story-entry img {
+  width: min(100%, 260px);
+  height: auto;
+  justify-self: end;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.story-detail h2 { margin-block: 14px 10px; }
+.story-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, .42fr);
+  align-items: start;
+  gap: 16px clamp(24px, 5vw, 72px);
+  margin-block: 22px 32px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.story-lead .story-summary { max-width: 36em; }
+.story-lead .story-kicker { margin-bottom: 7px; }
+.story-figure { max-width: 300px; justify-self: end; }
+.story-figure img { width: 100%; height: auto; }
+.story-figure figcaption { margin-top: 7px; font-size: .8rem; }
+.story-cover-credit { display: block; margin-top: 3px; }
+.story-prose { max-width: 43rem; }
+.story-prose section + section { margin-top: 28px; }
+.story-prose h3 { color: var(--indigo); font: 700 1.45rem/1.4 var(--font-display); }
+.story-prose p { margin-top: 8px; }
+.story-related { padding-top: 20px; border-top: 1px solid var(--line); }
+.story-related ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.story-related li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 5px 12px;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.story-related li p { grid-column: 1; margin: 0; color: var(--muted); font-size: .85rem; }
+.story-related li a { grid-area: 1 / 2 / 3 / 3; align-self: center; color: var(--indigo); }
+.story-references { margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--line); }
+.story-references ul { margin: 8px 0 0; padding-inline-start: 1.3em; }
+.story-references a { color: var(--indigo); overflow-wrap: anywhere; }
+
+@media (max-width: 650px) {
+  .stories-hero, .story-lead { grid-template-columns: 1fr; }
+  .story-entry {
+    grid-template-columns: minmax(0, 1fr) minmax(76px, .39fr);
+    align-items: start;
+    gap: 12px;
+  }
+  .story-figure { justify-self: start; width: min(100%, 260px); }
+}
+
+@media (max-width: 350px) {
+  .story-entry { grid-template-columns: 1fr; }
+  .story-entry img { width: min(100%, 200px); justify-self: start; }
+}

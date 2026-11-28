@@ -1,0 +1,214 @@
+[
+  {
+    "id": "suzhou-embroidery-category",
+    "prompt": "在国家级非物质文化遗产代表性项目名录中，苏绣属于哪个类别？",
+    "options": [
+      {"id": "a", "text": "传统技艺"},
+      {"id": "b", "text": "传统美术"},
+      {"id": "c", "text": "传统戏剧"},
+      {"id": "d", "text": "传统音乐"}
+    ],
+    "correctOptionId": "b",
+    "explanation": "苏绣是苏州刺绣的简称，国家级非遗名录将它归入传统美术。",
+    "projectIds": [1],
+    "sources": [{"title": "苏绣", "publisher": "中国非物质文化遗产网", "url": "https://www.ihchina.cn/project_details/13978"}]
+  },
+  {
+    "id": "jingdezhen-porcelain-forming",
+    "prompt": "景德镇手工制瓷技艺中，哪项用于制作瓷坯的形体？",
+    "options": [
+      {"id": "a", "text": "选瓷"},
+      {"id": "b", "text": "包装"},
+      {"id": "c", "text": "拉坯"},
+      {"id": "d", "text": "烧窑"}
+    ],
+    "correctOptionId": "c",
+    "explanation": "拉坯用于让泥料形成坯体。选瓷、包装和烧窑在项目资料中分列为其他工序。",
+    "projectIds": [4],
+    "sources": [{"title": "景德镇手工制瓷技艺", "publisher": "中国非物质文化遗产网", "url": "https://www.ihchina.cn/Article/Index/detail?id=14270"}]
+  },
+  {
+    "id": "taishan-shadow-play-repertoire",
+    "prompt": "国家级非遗名录的项目介绍特别提到，泰山皮影戏以哪一系列剧目著名？",
+    "options": [
+      {"id": "a", "text": "《泰山石敢当》系列"},
+      {"id": "b", "text": "《西游记》系列"},
+      {"id": "c", "text": "《三国演义》系列"},
+      {"id": "d", "text": "《白蛇传》系列"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "该项目的名录资料在介绍演出剧目时，特别指出《泰山石敢当》系列最为著名。",
+    "projectIds": [7],
+    "sources": [{"title": "皮影戏（泰山皮影戏）", "publisher": "中国非物质文化遗产网", "url": "https://www.ihchina.cn/project_details/13411/"}]
+  },
+  {
+    "id": "yangliuqing-block-wood",
+    "prompt": "官方项目资料提到，杨柳青镇外盛产哪种适宜雕刻年画木版的木材？",
+    "options": [
+      {
+        "id": "a",
+        "text": "松木"
+      },
+      {
+        "id": "b",
+        "text": "竹材"
+      },
+      {
+        "id": "c",
+        "text": "杜梨木"
+      },
+      {
+        "id": "d",
+        "text": "樟木"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "资料指出，当地盛产的杜梨木适合雕版，为杨柳青木版年画提供了工艺材料。",
+    "projectIds": [
+      5
+    ],
+    "sources": [
+      {
+        "title": "杨柳青木版年画",
+        "publisher": "中国非物质文化遗产网",
+        "url": "https://www.ihchina.cn/project_details/13899/"
+      }
+    ]
+  },
+  {
+    "id": "longquan-glazes",
+    "prompt": "中国非物质文化遗产网的龙泉青瓷专题列举了哪两种厚釉瓷？",
+    "options": [
+      {
+        "id": "a",
+        "text": "粉青、梅子青"
+      },
+      {
+        "id": "b",
+        "text": "青花、釉里红"
+      },
+      {
+        "id": "c",
+        "text": "祭红、霁蓝"
+      },
+      {
+        "id": "d",
+        "text": "白釉、黑釉"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "该专题在介绍龙泉青瓷的审美特色时，特举粉青与梅子青两种厚釉瓷。",
+    "projectIds": [
+      6
+    ],
+    "sources": [
+      {
+        "title": "龙泉青瓷传统烧制技艺",
+        "publisher": "中国非物质文化遗产网",
+        "url": "https://www.ihchina.cn/longquanyao.html"
+      }
+    ]
+  },
+  {
+    "id": "beijing-opera-voices",
+    "prompt": "京剧的两种主要声腔是什么？",
+    "options": [
+      {
+        "id": "a",
+        "text": "南梆子、娃娃调"
+      },
+      {
+        "id": "b",
+        "text": "四平调、反四平调"
+      },
+      {
+        "id": "c",
+        "text": "二簧、南梆子"
+      },
+      {
+        "id": "d",
+        "text": "二簧、西皮"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "官方项目资料把二簧与西皮列为京剧的主要声腔。资料提到的四平调和南梆子分别归入二簧与西皮。",
+    "projectIds": [
+      3
+    ],
+    "sources": [
+      {
+        "title": "京剧",
+        "publisher": "中国非物质文化遗产网",
+        "url": "https://www.ihchina.cn/project_details/13201"
+      }
+    ]
+  },
+  {
+    "id": "guqin-alternate-name",
+    "prompt": "古琴在官方项目资料中还有哪一个名称？",
+    "options": [
+      {
+        "id": "a",
+        "text": "七弦琴"
+      },
+      {
+        "id": "b",
+        "text": "琵琶"
+      },
+      {
+        "id": "c",
+        "text": "三弦"
+      },
+      {
+        "id": "d",
+        "text": "扬琴"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "古琴又称七弦琴。名录的浙派古琴条目用这个名称介绍这件平置弹奏的弦乐器。",
+    "projectIds": [
+      9
+    ],
+    "sources": [
+      {
+        "title": "古琴艺术（浙派）",
+        "publisher": "中国非物质文化遗产网",
+        "url": "https://www.ihchina.cn/project_details/12490.html"
+      }
+    ]
+  },
+  {
+    "id": "zhejiang-guqin-aesthetic",
+    "prompt": "官方项目资料用哪组词概括浙派古琴追求的艺术境界？",
+    "options": [
+      {
+        "id": "a",
+        "text": "高亢、明快、紧凑、激越"
+      },
+      {
+        "id": "b",
+        "text": "清、微、淡、远"
+      },
+      {
+        "id": "c",
+        "text": "浓、烈、繁、密"
+      },
+      {
+        "id": "d",
+        "text": "雄浑、壮阔、急促、张扬"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "该条目用清、微、淡、远概括浙派古琴的艺术境界，反映了它对文雅和恬静意境的追求。",
+    "projectIds": [
+      9
+    ],
+    "sources": [
+      {
+        "title": "古琴艺术（浙派）",
+        "publisher": "中国非物质文化遗产网",
+        "url": "https://www.ihchina.cn/project_details/12490.html"
+      }
+    ]
+  }
+]

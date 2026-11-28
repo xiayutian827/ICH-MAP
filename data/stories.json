@@ -1,0 +1,137 @@
+[
+  {
+    "id": "jingdezhen-porcelain-workshop",
+    "title": "从工序读懂一件瓷器",
+    "summary": "从成型、施釉到装烧，沿几道工序看景德镇手工制瓷如何让泥料成为瓷器。",
+    "category": "craft",
+    "projectIds": [4],
+    "cover": {
+      "image": "assets/images/puzzles/jingdezhen-porcelain.webp",
+      "alt": "一件青花瓷盘，盘面绘有波浪和龙纹",
+      "caption": "青花海水龙纹盘｜大都会艺术博物馆藏",
+      "sourceId": "met-42497"
+    },
+    "sections": [
+      {
+        "heading": "先看器形：成型与修整",
+        "paragraphs": [
+          "看一件瓷器，可以先从轮廓和底足看起。国家级非遗名录的项目资料把拉坯、印坯、利坯和修足列为景德镇传统成型与修整技艺。拉坯让泥料形成坯体，利坯进一步修整坯体，修足则着眼于器物底部。轮廓与底足由不同的工序逐步完成。"
+        ],
+        "sourceIds": ["ichchina-14270"]
+      },
+      {
+        "heading": "再看表面：装饰与施釉",
+        "paragraphs": [
+          "名录资料把蘸釉、荡釉列为传统施釉做法，也记载了景德镇在元代发展青花釉下彩绘的过程。读到「釉下」二字，可以留意图案与釉的关系：青花纹饰绘于釉层之下。配图中的海水龙纹盘，馆藏说明即将它标为景德镇窑釉下钴蓝彩瓷。"
+        ],
+        "sourceIds": ["ichchina-14270", "met-42497"]
+      },
+      {
+        "heading": "最后看入窑：装烧与分工",
+        "paragraphs": [
+          "施釉之后，怎样把坯体装进窑里，也是制瓷技艺的一部分。名录资料列举了匣钵仰烧、垫钵覆烧和支圈覆烧等做法，呈现出不同的装放与支承方式。资料还记载，至明清时期，景德镇的制瓷体系已把从原料准备到烧造、选瓷等工作分得很细。顺着这些工序再看一件瓷器，便能读出多道工作如何彼此衔接。"
+        ],
+        "sourceIds": ["ichchina-14270"]
+      }
+    ],
+    "sources": [
+      {
+        "id": "ichchina-14270",
+        "title": "景德镇手工制瓷技艺",
+        "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+        "url": "https://www.ihchina.cn/Article/Index/detail?id=14270"
+      },
+      {
+        "id": "met-42497",
+        "title": "Dish with dragon amid waves（馆藏说明及图像）",
+        "publisher": "大都会艺术博物馆",
+        "url": "https://www.metmuseum.org/art/collection/search/42497"
+      }
+    ]
+  },
+  {
+    "id": "shadow-puppetry-two-regions",
+    "title": "一张幕布，两地皮影",
+    "summary": "从泰安的声腔、脸谱到湖南的影人造型与舞台动作，读两地如何把地方艺术带上幕布。",
+    "category": "performance",
+    "projectIds": [
+      7,
+      8
+    ],
+    "cover": {
+      "image": "assets/images/puzzles/chinese-shadow-puppetry.webp",
+      "alt": "幕布上两位彩色皮影人物隔桌而坐",
+      "caption": "中国皮影戏场景｜图片来源未注明演出地点",
+      "sourceId": "commons-shadow",
+      "credit": "摄影：악준동；方形裁切及 WebP 转换",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "sections": [
+      {
+        "heading": "泰山皮影：听泰安的声腔，看地方脸谱",
+        "paragraphs": [
+          "想辨认泰山皮影戏的地方特色，可以把注意力放在唱腔和人物的脸上。国家级非遗名录的项目资料记载，它延续了早期山东皮影的一种曲调，也吸收了泰安当地戏曲的唱法。人物脸谱的设计则从泰山民间剪纸和戏曲脸谱中取法。",
+          "泰山风景名胜区管理委员会的资料还介绍了口传在演出中的作用，并把《泰山石敢当》系列列为代表剧目。唱腔、脸谱和剧目，提供了三条认识泰安地方艺术的线索。"
+        ],
+        "sourceIds": [
+          "ichchina-13411",
+          "taishan-heritage"
+        ]
+      },
+      {
+        "heading": "湖南皮影：从影人造型看到台上动作",
+        "paragraphs": [
+          "在湖南皮影戏的名录资料里，影人的造型是一个鲜明的切入点。资料提到影人多用纸制，制作者借鉴剪纸和绘画，也运用雕刻手法来处理造型。看演出时，还可以留意不同角色的动作，以及动作如何表现人物。",
+          "湖南省人民政府门户网站转载的文化资料列出《龟与鹤》等作品，并介绍了湖南皮影戏对动物题材的探索。由影人的造型看到它在幕布上的动作，可以体会制作和表演怎样配合。"
+        ],
+        "sourceIds": [
+          "ichchina-13415",
+          "hunan-government"
+        ]
+      },
+      {
+        "heading": "两地对读：从声音和形象观察皮影",
+        "paragraphs": [
+          "两地都可以从影人的造型入手。对照项目资料，泰山皮影的脸谱能联系到当地剪纸和戏曲传统；湖南皮影的影型制作也借鉴剪纸，还把绘画和雕刻的手法带入造型。继续看演出，泰山条目强调地方声腔，湖南条目则特别提到动作表现。把声音、造型与动作放在一起观察，能更具体地理解各地皮影的特色。"
+        ],
+        "sourceIds": [
+          "ichchina-13411",
+          "ichchina-13415"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "ichchina-13411",
+        "title": "皮影戏（泰山皮影戏）",
+        "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+        "url": "https://www.ihchina.cn/project_details/13411/"
+      },
+      {
+        "id": "ichchina-13415",
+        "title": "皮影戏（湖南皮影戏）",
+        "publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+        "url": "https://www.ihchina.cn/project_details/13415"
+      },
+      {
+        "id": "taishan-heritage",
+        "title": "泰山皮影戏",
+        "publisher": "泰山风景名胜区管理委员会",
+        "url": "https://tsgw.taian.gov.cn/art/2026/3/23/art_363610_10321001.html"
+      },
+      {
+        "id": "hunan-government",
+        "title": "皮影戏",
+        "publisher": "湖南省人民政府门户网站（资料来源：湖南省文化厅网站）",
+        "url": "https://www.hunan.gov.cn/hnszf/jxxx/hxwh/txq/201711/t20171111_4685242.html"
+      },
+      {
+        "id": "commons-shadow",
+        "title": "Chinese shadow puppetry（配图）",
+        "publisher": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Chinese_shadow_puppetry.jpg"
+      }
+    ]
+  }
+]

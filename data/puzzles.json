@@ -1,0 +1,36 @@
+[
+  {
+    "projectId": 1,
+    "image": "assets/images/puzzles/suzhou-embroidery.webp",
+    "imageTitle": "苏绣猫图",
+    "alt": "苏绣作品中的橘色小猫，眼睛和毛发以细密绣线表现",
+    "source": "https://commons.wikimedia.org/wiki/File:Suzhou_cat_embroidery.jpg",
+    "author": "Cecikierk（摄影）",
+    "license": "公有领域（摄影者声明）",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Suzhou_cat_embroidery.jpg#Licensing",
+    "adaptation": "方形裁切并转换为 WebP，用作拼图。"
+  },
+  {
+    "projectId": 4,
+    "image": "assets/images/puzzles/jingdezhen-porcelain.webp",
+    "imageTitle": "青花海水龙纹盘",
+    "alt": "景德镇青花瓷盘，盘心绘有穿行于浪涛之间的龙",
+    "source": "https://www.metmuseum.org/art/collection/search/42497",
+    "author": "制作者未注明；大都会艺术博物馆开放馆藏图像",
+    "license": "公有领域（The Met Open Access / CC0）",
+    "licenseUrl": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+    "adaptation": "方形裁切并转换为 WebP，用作拼图。"
+  },
+  {
+    "projectId": 7,
+    "image": "assets/images/puzzles/chinese-shadow-puppetry.webp",
+    "imageTitle": "中国皮影戏《武松》场景",
+    "alt": "幕布上两位彩色皮影人物隔桌而坐",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinese_shadow_puppetry.jpg",
+    "author": "악준동（摄影）",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "adaptation": "方形裁切并转换为 WebP；改编图像沿用 CC BY-SA 4.0。",
+    "note": "图像用于认识中国皮影戏，来源页未标明为泰山皮影戏演出。"
+  }
+]

@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+  --paper: #F7F3EA;
+  --ink: #252321;
+  --cinnabar: #A82D35;
+  --indigo: #304650;
+  --muted: #60564C;
+  --line: #DCD2C3;
+  --font-body: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-display: "Songti SC", "STSong", "Noto Serif CJK SC", SimSun, serif;
+  --measure: 1200px;
+  --gutter: clamp(20px, 5vw, 72px);
+  --section-space: clamp(56px, 7vw, 104px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1rem/1.75 var(--font-body);
+}
+
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { line-height: 1.35; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--cinnabar); outline-offset: 4px; }
+
+.container {
+  width: min(var(--measure), 100% - var(--gutter) * 2);
+  margin-inline: auto;
+}

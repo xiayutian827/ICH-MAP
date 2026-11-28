@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>遗脉地图 ICH MAP</title>
+
+  <!-- Leaflet地图样式 -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<link rel="stylesheet"
+  href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+
+<link rel="stylesheet"
+  href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+
+  <link rel="stylesheet" href="../assets/css/pages/map.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- 左侧搜索面板 -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="logo">遗</div>
+      <div>
+        <h1>遗脉地图</h1>
+        <p>ICH MAP · CULTURAL DISCOVERY</p>
+      </div>
+    </div>
+
+    <div class="intro">
+      <h2>探索非遗，<br>发现文化之美。</h2>
+      <p>以地图为入口，探索中国非物质文化遗产的地域分布与文化故事。</p>
+    </div>
+
+    
+<div class="search-box">
+  <span>⌕</span>
+
+  <input id="search"
+    placeholder="搜索非遗名称或城市..."
+    autocomplete="off">
+
+  <button id="clearSearch" type="button"
+    title="清除搜索">×</button>
+</div>
+
+
+    <select id="category">
+      <option value="">全部非遗类别</option>
+      <option value="传统美术">传统美术</option>
+      <option value="传统技艺">传统技艺</option>
+      <option value="传统戏剧">传统戏剧</option>
+      <option value="传统音乐">传统音乐</option>
+    </select>
+
+    <div class="section-title">
+      <span id="listTitle">非遗探索</span>
+      <span class="count" id="count">加载中…</span>
+    </div>
+
+    <div id="results"></div>
+
+    <div id="detail"></div>
+
+  </aside>
+
+  <!-- 地图 -->
+  <main class="map-area">
+
+    <div id="map"></div>
+
+    <div class="map-label">
+      <span class="red-dot"></span>
+      非遗关联地点
+    </div>
+
+    <div class="map-tip">
+      拖动地图探索 · 滚轮缩放 · 点击红点查看非遗
+    </div>
+
+  </main>
+
+</div>
+
+<!-- Leaflet地图程序 -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+<script type="module" src="../assets/js/pages/map.js"></script>
+
+</body>
+</html>
